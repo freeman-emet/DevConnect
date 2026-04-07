@@ -1,0 +1,14 @@
+{
+  "name": "devcontext",
+  "version": "0.2.0",
+  "description": "One source of truth for AI coding rules and design specs across every editor",
+  "bin": { "devcontext": "./devcontext.mjs" },
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["cursor", "claude", "windsurf", "copilot", "ai", "coding-rules", "design-tokens"],
+  "files": ["devcontext.mjs"],
+  "scripts": {
+    "prepare": "node devcontext.mjs sync"
+  },
+  "engines": { "node": ">=18" }
+}
